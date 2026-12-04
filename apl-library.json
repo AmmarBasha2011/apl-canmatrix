@@ -1,0 +1,20 @@
+{
+  "name": "canmatrix",
+  "package": "canmatrix",
+  "version": "1.0.0",
+  "title": "مكتبة canmatrix — مكتبة canmatrix للغة APL للغة APL",
+  "description": "مكتبة canmatrix للغة APL. كلمات عربية للغة APL تلف حزمة canmatrix.",
+  "entry": "canmatrix_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "canmatrix"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "canmatrix"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-canmatrix"
+}

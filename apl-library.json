@@ -3,7 +3,7 @@
  "package": "canmatrix",
  "version": "1.0.0",
  "title": "مكتبة canmatrix للغة APL",
- "description": "مكتبة canmatrix للغة APL. كلمات عربية للغة APL تلف حزمة canmatrix.",
+ "description": "التعامل مع مصفوفات اتصالات السيارات (CAN) بأسماء عربية: دمج الرسائل وتسميتها بأسماء SAE.",
  "entry": "canmatrix_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
